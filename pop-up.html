@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=
+    , initial-scale=1.0"
+		/>
+		<title>Document</title>
+
+		<style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                background-color: transparent;
+            }
+
+			.pop-up {
+				max-width: 60%;
+				min-height: 400px;
+				margin: 0 auto;
+				border: 2px solid #000;
+				padding: 20px;
+				position: fixed;
+                left: 18%;
+                top: 10%;
+				z-index: 9999;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+
+			.pop-up-container {
+				display: flex;
+				justify-content: center;
+			}
+
+			.pop-up-container-left {
+				width: 50%;
+				border-right: 1px solid #000;
+				padding: 20px;
+			}
+
+			.pop-up-container-left img {
+				width: 400px;
+				height: 400px;
+			}
+
+			.pop-up-container-right {
+				width: 50%;
+				padding: 20px;
+				display: flex;
+				flex-direction: column;
+			}
+
+			.close-icon {
+				position: relative;
+				width: 15px;
+				height: 15px;
+				left: 400px;
+				cursor: pointer;
+			}
+
+			.pop-up-title {
+				font-size: 22px;
+				text-align: center;
+				font-family: inherit;
+				margin-bottom: 0;
+			}
+
+			.pop-up-discount {
+				font-size: 55px;
+				text-align: center;
+				margin-top: 15px;
+				margin-bottom: 10px;
+			}
+
+			.pop-up-para {
+				text-align: center;
+				font-family: inherit;
+				font-size: 24px;
+				letter-spacing: 1px;
+				margin-top: 5px;
+			}
+
+			.pop-up-container-right form {
+				display: flex;
+				flex-direction: column;
+				gap: 10px;
+			}
+
+			.pop-up-input-field {
+				width: 350px;
+				margin: 0 auto;
+				padding: 10px;
+				font-size: 18px;
+				text-align: left;
+				border-radius: 10px;
+				outline: none;
+				border: 1px solid #000;
+			}
+
+			.pop-up-btn {
+				width: 375px;
+				margin: 0 auto;
+				padding: 15px 10px;
+				font-size: 18px;
+				text-align: left;
+				border-radius: 10px;
+				outline: none;
+				border: none;
+				text-align: center;
+				background: #000;
+				color: #fff;
+			}
+
+			.pop-up-end-para {
+				text-align: center;
+				font-size: 16px;
+				color: grey;
+				margin-top: 10px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="pop-up">
+			<div class="pop-up-container">
+				<div class="pop-up-container-left">
+					<img src="./images/Vertical Logo@16x.png" alt="" class="main-image" />
+				</div>
+				<div class="pop-up-container-right">
+					<img
+						src="./images/close.png"
+						alt=""
+						class="close-icon"
+						onclick="closePopup()"
+					/>
+					<h1 class="pop-up-title">The Galore Gourmet</h1>
+					<h3 class="pop-up-discount">Get 10% Off Your First Order</h3>
+					<p class="pop-up-para">Enter Your Name and Email Below</p>
+					<form action="./email.php">
+						<input
+							type="text"
+							placeholder="First Name"
+							class="pop-up-input-field"
+							name="first-name"
+						/>
+						<input
+							type="email"
+							placeholder="Email Address"
+							class="pop-up-input-field"
+							name="email"
+						/>
+						<input
+							type="submit"
+							value="Get 10% Off Now"
+							class="pop-up-btn"
+							name="submit"
+						/>
+					</form>
+					<p class="pop-up-end-para" onclick="closePopup()">
+						No discount, thanks
+					</p>
+				</div>
+			</div>
+		</div>
+
+		<script>
+			function closePopup() {
+				document.querySelector('.pop-up').style.display = 'none';
+			}
+		</script>
+	</body>
+</html>
